@@ -1,0 +1,134 @@
+body {
+    margin: 0%;
+    padding: 0cap;
+    background-color: rgb(59, 75, 103);
+  }
+
+  section {
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgb(129, 144, 185);
+    height: 25%;
+    width: 35%;
+    padding: 8%;
+    border-radius: 10px;
+  }
+
+  h2 {
+    font-weight: bold;
+    font-size: small;
+    text-transform: uppercase;
+    color: #3648a5;
+    position: relative;
+  }
+
+  p {
+    color: white;
+    font-weight: bold;
+  }
+
+  button {
+    background-color: aqua;
+    padding: 9px;
+    border-radius: 50%;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 30px;
+  }
+
+  .line {
+
+    width: 115px;
+    background-color: #3648a5;
+    height: 3px;
+    margin: 6px 0;
+  }
+
+  #pause {
+    display: flex;
+    position: relative;
+    /* bottom: -95px; */
+  }
+
+  /* #pause {
+    display: none;
+  } */
+
+  @media screen and (min-width:1200px) {
+    body {
+      margin: 0%;
+      padding: 0cap;
+      background-color: rgb(59, 75, 103);
+    }
+
+    section {
+      text-align: center;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background-color: rgb(129, 144, 185);
+      height: 20%;
+      width: 15%;
+      padding: 6%;
+      border-radius: 10px;
+    }
+
+    h2 {
+      position: relative;
+      top: -29%;
+      font-size: large;
+      font-weight: bolder;
+    }
+
+  }
+
+  /* Extra small devices (phones, 600px and down) */
+  @media only screen and (max-width: 600px) {
+    body {
+      margin: 0%;
+      padding: 0%;
+      background-color: rgb(224, 26, 26);
+    }
+
+
+  }
+
+  /* Small devices (portrait tablets and large phones, 600px and up) somi k phone me rotate krne k baad yeh aata hai */
+   @media only screen and (min-width: 600px) {
+    body {
+      /* display: none; */
+      background-color: #1fefd7;
+      ;
+    }
+  }
+
+  /* Medium devices (landscape tablets, 768px and up) */
+  @media only screen and (min-width: 768px) {
+    body {
+      margin: 0%;
+      padding: 0%;
+      background-color: rgb(153, 255, 0);
+    }
+    #pause{
+      display: none;
+    }
+  }
+
+  /* Large devices (laptops/desktops, 992px and up) */
+  @media only screen and (min-width: 992px) {
+    body {
+      margin: 0%;
+      padding: 0%;
+      background-color: rgb(14, 12, 12);
+    }
+
+    #pause{
+      display: none;
+    }
+  }
